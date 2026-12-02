@@ -1,50 +1,52 @@
-<div align="center">
+# Thai
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=14B8A6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Thai+%F0%9F%91%8B;Applied+AI+%C2%B7+Agentic+Automation;Compliance+%26+Document+Intelligence" alt="Intro" />
+**MS Applied AI and MBA, University of San Diego**
 
-**MS Applied AI (University of San Diego) · MBA · 10 years in payroll & prevailing-wage compliance**
+About 10 years in payroll and compliance, including certified payroll, prevailing wage, DIR/eCPR, and Davis-Bacon.
 
-I build AI agents and machine-learning systems that do real operational work: reconciling books, reading documents, forecasting from sensor data, and shipping the tools customers use.
+I build applied AI systems that do real operational work: reconciling books, reading documents, forecasting from sensor data, and shipping tools people can use. I am also learning Python for robotics, with a longer-term interest in a humanoid-robot architecture of one brain plus skill packs.
 
-<a href="https://oxayavongsa.github.io/ai-automation-portfolio/"><img src="https://img.shields.io/badge/▶_Live_Portfolio-14B8A6?style=for-the-badge" /></a>
-<a href="https://www.linkedin.com/in/oxayavongsa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.novard.ai"><img src="https://img.shields.io/badge/novard.ai-111827?style=for-the-badge" /></a>
+Founder of [Novard.ai](https://www.novard.ai), an AI R&D studio.
 
-</div>
+[Novard.ai](https://www.novard.ai) · [YouTube @novardai](https://www.youtube.com/@novardai) · [Apify Store](https://apify.com/novard.ai) · [Portfolio](https://oxayavongsa.github.io/ai-automation-portfolio/) · [LinkedIn](https://www.linkedin.com/in/oxayavongsa)
 
-### 🌌 Novard.ai · Nova R&D Labs
+Open to forward deployed engineer and applied AI builder roles.
 
-My applied AI studio. Novard turns real business problems into shipped software: AI agents, video translation, and bookkeeping and payroll tools for small businesses.
+## Novard.ai
 
-- **Live now:** SwitchLingo, Lazy Accounting, WipeMyBills (waitlist) and the AI agents below
-- **Site:** [novard.ai](https://www.novard.ai)
+Current work from the studio includes:
 
-### 🚧 Building now
+- **YouTube [@novardai](https://www.youtube.com/@novardai)** — finance and AI education, with mascots Novi, Pip, and Spark, produced through an automated video pipeline
+- **[Apify Store](https://apify.com/novard.ai)** — public data tools for freight, compliance, and sales teams:
+  - [FMCSA Carrier Watchlist](https://apify.com/novard.ai/fmcsa-carrier-watchlist-monitor) — authority, insurance, and out-of-service monitoring from official FMCSA data
+  - [SEC Form D Fresh Capital Radar](https://apify.com/novard.ai/sec-form-d-fresh-capital-radar) — a daily list of companies that just raised private funding, from SEC filings
 
-| Project | Highlights |
-|---|---|
-| **SwitchLingo** · [switchlingo.ai](https://switchlingo.ai) · [overview](https://github.com/oxayavongsa/switchlingo.ai) | AI video translation: subtitles + voice-over that keeps the speaker's voice, 108 languages, community-corrected translations, focus on underserved languages like Lao, Isan and Hmong |
-| **WipeMyBills** · [wipemybills.com](https://wipemybills.com) · [code](https://github.com/oxayavongsa/wipe-my-bills-app) | Verified working people list bills, donors pay the biller directly. One Expo codebase for iOS, Android and web, Supabase backend, AI request reviewer, Stripe payments, 50-state rules engine |
-| **Lazy Accounting** · [lazyaccounting.com](https://lazyaccounting.com) · [open-source core](https://github.com/oxayavongsa/lazy-accounting-core) | Free, open-source bookkeeping for freelancers and small businesses: Plaid bank sync, AI categorizing, receipts, GPS mileage, invoices, payroll, 1099s, live Schedule C and quarterly tax estimates, 12 industry-ready charts of accounts |
-| **THRESHOLD: Night Shift** · [play free in browser](https://threshold-night-shift.pages.dev) | Mixed-reality horror game for Meta Quest 3, built with an automated freeze-gate test so no release ships with a stall |
-
-### 🤖 AI agents & automation
+### Other shipped work
 
 | Project | Highlights |
 |---|---|
-| [**ai-automation-portfolio**](https://github.com/oxayavongsa/ai-automation-portfolio) | Scheduled reconciliation agent, MCP video pipeline, LLM deal screener, web apps · [live demos](https://oxayavongsa.github.io/ai-automation-portfolio/) |
+| **SwitchLingo** · [switchlingo.ai](https://switchlingo.ai) · [overview](https://github.com/oxayavongsa/switchlingo.ai) | AI video translation: subtitles and voice-over that keeps the speaker's voice, 108 languages, community-corrected translations, with a focus on underserved languages such as Lao, Isan, and Hmong |
+| **WipeMyBills** · [wipemybills.com](https://wipemybills.com) · [code](https://github.com/oxayavongsa/wipe-my-bills-app) | Verified working people list bills; donors pay the biller directly. One Expo codebase for iOS, Android, and web, with a Supabase backend, AI request reviewer, Stripe payments, and a 50-state rules engine |
+| **Lazy Accounting** · [lazyaccounting.com](https://lazyaccounting.com) · [open-source core](https://github.com/oxayavongsa/lazy-accounting-core) | Free, open-source bookkeeping for freelancers and small businesses: Plaid bank sync, AI categorizing, receipts, GPS mileage, invoices, payroll, 1099s, live Schedule C and quarterly tax estimates, and 12 industry-ready charts of accounts |
+| **THRESHOLD: Night Shift** · [play in the browser](https://threshold-night-shift.pages.dev) | Mixed-reality horror game for Meta Quest 3, with an automated freeze-gate test so no release ships with a stall |
+
+## AI agents and automation
+
+| Project | Highlights |
+|---|---|
+| [**ai-automation-portfolio**](https://github.com/oxayavongsa/ai-automation-portfolio) | Scheduled reconciliation agent, MCP video pipeline, LLM deal screener, and web apps · [live demos](https://oxayavongsa.github.io/ai-automation-portfolio/) |
 | [**ai-agents**](https://github.com/oxayavongsa/ai-agents) | Python automations that run a small business's admin every morning |
 
-### 🧠 Machine learning & MLOps
+## Machine learning and MLOps
 
 | Project | Highlights |
 |---|---|
-| [**mlops-cardiovascular-pipeline**](https://github.com/oxayavongsa/mlops-cardiovascular-pipeline) | AWS SageMaker pipeline: Feature Store, CI/CD, batch inference, Model Monitor + CloudWatch · AUC 0.795 |
+| [**mlops-cardiovascular-pipeline**](https://github.com/oxayavongsa/mlops-cardiovascular-pipeline) | AWS SageMaker pipeline: Feature Store, CI/CD, batch inference, Model Monitor, and CloudWatch · AUC 0.795 |
 | [**mental-health-risk-modeling**](https://github.com/oxayavongsa/mental-health-risk-modeling) | Capstone: TabNet-style NN vs. logistic regression vs. ensemble · 0.79 accuracy, 0.94 AUC · Gradio demo |
 | [**ml-vehicle-fraud-detection**](https://github.com/oxayavongsa/ml-vehicle-fraud-detection) | 8 models benchmarked on imbalanced insurance claims · ~95% fraud recall |
 | [**real-estate-tier-classification**](https://github.com/oxayavongsa/real-estate-tier-classification) | 1.38M listings classified into pricing tiers · Random Forest 0.89 AUC |
 
-### 👁️ Deep learning, NLP & computer vision
+## Deep learning, NLP, and computer vision
 
 | Project | Highlights |
 |---|---|
@@ -52,34 +54,17 @@ My applied AI studio. Novard turns real business problems into shipped software:
 | [**nlp-context-aware-chatbot**](https://github.com/oxayavongsa/nlp-context-aware-chatbot) | T5-small fine-tuned on 220K movie dialogues in PyTorch |
 | [**generative-ai-chatbot**](https://github.com/oxayavongsa/generative-ai-chatbot) | Voice-enabled Streamlit chatbot (T5 + gTTS), Codespaces-ready |
 
-### 📡 IoT & time series
+## IoT and time series
 
 | Project | Highlights |
 |---|---|
-| [**iot-smarthouse-energy**](https://github.com/oxayavongsa/iot-smarthouse-energy) | LSTM temp forecast (RMSE 0.81 °C), CNN comfort classifier (94.5%), SARIMAX, Tableau dashboard |
+| [**iot-smarthouse-energy**](https://github.com/oxayavongsa/iot-smarthouse-energy) | LSTM temperature forecast (RMSE 0.81 °C), CNN comfort classifier (94.5%), SARIMAX, Tableau dashboard |
 | [**aai-iot-lstm**](https://github.com/oxayavongsa/aai-iot-lstm) · [**linear-regression**](https://github.com/oxayavongsa/aai-iot-linear-regression) · [**cleaning-and-eda**](https://github.com/oxayavongsa/aai-iot-cleaning-and-eda) | Streaming smart-meter forecasting labs on 2M+ readings |
 
-<sub>📚 Full index of every project, including archived coursework: [**projects**](https://github.com/oxayavongsa/projects)</sub>
+Full index of every project, including archived coursework: [projects](https://github.com/oxayavongsa/projects).
 
-### 📈 GitHub activity
+## Stack
 
-<div align="center">
+Python, JavaScript, HTML/CSS, Node.js, AWS, TensorFlow, PyTorch, scikit-learn, Jupyter, Hugging Face, SageMaker, Tableau, Git, Claude, MCP, QuickBooks, and Zapier.
 
-<img height="165" src="https://streak-stats.demolab.com?user=oxayavongsa&hide_border=true&theme=tokyonight&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=oxayavongsa&theme=tokyo-night&hide_border=true&color=14B8A6&line=14B8A6&point=ffffff&area=true" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oxayavongsa/oxayavongsa/output/snake-dark.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/oxayavongsa/oxayavongsa/output/snake.svg" />
-</picture>
-
-</div>
-
-### 🧰 Stack
-
-<img src="https://skillicons.dev/icons?i=py,js,html,css,nodejs,aws,tensorflow,pytorch,sklearn,git,github,vscode&theme=dark" />
-
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" /> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/SageMaker-FF9900?style=flat-square&logo=amazonaws&logoColor=white" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" /> <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" /> <img src="https://img.shields.io/badge/QuickBooks-2CA01C?style=flat-square&logo=quickbooks&logoColor=white" /> <img src="https://img.shields.io/badge/Zapier-FF4A00?style=flat-square&logo=zapier&logoColor=white" />
-
-📫 **Open to AI/ML and automation roles, partnerships, and investor conversations.** Reach me on [LinkedIn](https://www.linkedin.com/in/oxayavongsa) or at [novard.ai](https://www.novard.ai).
+Open to forward deployed engineer and applied AI builder roles. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/oxayavongsa) or [novard.ai](https://www.novard.ai).
