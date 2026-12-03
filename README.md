@@ -40,7 +40,7 @@ My applied AI R&D studio. **Site:** [novard.ai](https://www.novard.ai)
 | Project | Highlights |
 |---|---|
 | [**ai-automation-portfolio**](https://github.com/oxayavongsa/ai-automation-portfolio) | Scheduled reconciliation agent, MCP video pipeline, LLM deal screener, and web apps · [live demos](https://oxayavongsa.github.io/ai-automation-portfolio/) |
-| [**ai-agents**](https://github.com/oxayavongsa/ai-agents) | Python automations that run a small business's admin every morning |
+| [**python-admin-agents**](https://github.com/oxayavongsa/ai-automation-portfolio/tree/main/agents/python-admin-agents) | Python automations that run a small business's admin every morning |
 
 ### 🧠 Machine learning & MLOps
 
@@ -64,7 +64,7 @@ My applied AI R&D studio. **Site:** [novard.ai](https://www.novard.ai)
 | Project | Highlights |
 |---|---|
 | [**iot-smarthouse-energy**](https://github.com/oxayavongsa/iot-smarthouse-energy) | LSTM temperature forecast (RMSE 0.81 °C), CNN comfort classifier (94.5%), SARIMAX, Tableau dashboard |
-| [**aai-iot-lstm**](https://github.com/oxayavongsa/aai-iot-lstm) · [**linear-regression**](https://github.com/oxayavongsa/aai-iot-linear-regression) · [**cleaning-and-eda**](https://github.com/oxayavongsa/aai-iot-cleaning-and-eda) | Streaming smart-meter forecasting labs on 2M+ readings |
+| [**aai-iot-household-power**](https://github.com/oxayavongsa/aai-iot-household-power) | Streaming smart-meter forecasting labs on 2M+ readings |
 
 <sub>📚 Full index of every project, including archived coursework: [**projects**](https://github.com/oxayavongsa/projects)</sub>
 
