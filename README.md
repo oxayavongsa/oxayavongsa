@@ -56,8 +56,7 @@ My applied AI R&D studio. **Site:** [novard.ai](https://www.novard.ai)
 | Project | Highlights |
 |---|---|
 | [**cv-image-to-text-ocr**](https://github.com/oxayavongsa/cv-image-to-text-ocr) | OpenCV preprocessing + EasyOCR vs. TrOCR on TextOCR · TrOCR ~68% lower WER |
-| [**nlp-context-aware-chatbot**](https://github.com/oxayavongsa/nlp-context-aware-chatbot) | T5-small fine-tuned on 220K movie dialogues in PyTorch |
-| [**generative-ai-chatbot**](https://github.com/oxayavongsa/generative-ai-chatbot) | Voice-enabled Streamlit chatbot (T5 + gTTS), Codespaces-ready |
+| [**generative-ai-chatbot**](https://github.com/oxayavongsa/generative-ai-chatbot) | T5-small fine-tuned on 220K movie dialogues, served as a voice-enabled Streamlit app (T5 + gTTS) |
 
 ### 📡 IoT & time series
 
