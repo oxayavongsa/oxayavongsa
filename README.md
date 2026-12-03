@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=14B8A6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Thai+%F0%9F%91%8B;Applied+AI+Builder+%C2%B7+Forward+Deployed;Compliance+%26+Document+Intelligence" alt="Intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=14B8A6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Thai+%F0%9F%91%8B;Founder+of+Novard.ai;Applied+AI+%C2%B7+Agents+%26+Robotics" alt="Intro" />
 
 **MS Applied AI and MBA, University of San Diego · ~10 years in payroll and compliance** (certified payroll, prevailing wage, DIR/eCPR, Davis-Bacon)
 
@@ -18,12 +18,13 @@ Founder of [Novard.ai](https://www.novard.ai), an AI R&D studio. **Open to forwa
 
 ### 🌌 Novard.ai
 
-Current work from the studio includes:
+My applied AI R&D studio. **Site:** [novard.ai](https://www.novard.ai)
 
-- **YouTube [@novardai](https://www.youtube.com/@novardai)** — finance and AI education, with mascots Novi, Pip, and Spark, produced through an automated video pipeline
-- **[Apify Store](https://apify.com/novard.ai)** — public data tools for freight, compliance, and sales teams:
-  - [FMCSA Carrier Watchlist](https://apify.com/novard.ai/fmcsa-carrier-watchlist-monitor) — authority, insurance, and out-of-service monitoring from official FMCSA data
-  - [SEC Form D Fresh Capital Radar](https://apify.com/novard.ai/sec-form-d-fresh-capital-radar) — a daily list of companies that just raised private funding, from SEC filings
+| Project | Highlights |
+|---|---|
+| **YouTube [@novardai](https://www.youtube.com/@novardai)** | Finance and AI education, with mascots Novi, Pip, and Spark, produced through an automated video pipeline |
+| **[FMCSA Carrier Watchlist](https://apify.com/novard.ai/fmcsa-carrier-watchlist-monitor)** · [Apify Store](https://apify.com/novard.ai) | Authority, insurance, and out-of-service monitoring from official FMCSA data, built for freight brokers and shippers |
+| **[SEC Form D Fresh Capital Radar](https://apify.com/novard.ai/sec-form-d-fresh-capital-radar)** · [Apify Store](https://apify.com/novard.ai) | A daily list of companies that just raised private funding, from SEC filings, built for sales and business development teams |
 
 ### 🚀 Other shipped work
 
