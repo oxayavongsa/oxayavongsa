@@ -74,7 +74,7 @@ My applied AI R&D studio. **Site:** [novard.ai](https://www.novard.ai)
 
 <img height="165" src="https://streak-stats.demolab.com?user=oxayavongsa&hide_border=true&theme=tokyonight&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=oxayavongsa&theme=tokyo-night&hide_border=true&color=14B8A6&line=14B8A6&point=ffffff&area=true" />
+<img alt="GitHub contribution graph for the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oxayavongsa&theme=tokyonight" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oxayavongsa/oxayavongsa/output/snake-dark.svg" />
