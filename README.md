@@ -23,6 +23,7 @@ My applied AI R&D studio. **Site:** [novard.ai](https://www.novard.ai)
 | Project | Highlights |
 |---|---|
 | **YouTube [@novardai](https://www.youtube.com/@novardai)** | Finance and AI education, with mascots Novi, Pip, and Spark, produced through an automated video pipeline · [showcase](https://oxayavongsa.github.io/youtube-novi-showcase/) |
+| **Novard Minis** | Star Crew Series 1: blind-box keychains of the channel mascots Novi, Pip, and Spark (in development) |
 | **[FMCSA Carrier Watchlist](https://apify.com/novard.ai/fmcsa-carrier-watchlist-monitor)** · [Apify Store](https://apify.com/novard.ai) | Authority, insurance, and out-of-service monitoring from official FMCSA data, built for freight brokers and shippers |
 | **[SEC Form D Fresh Capital Radar](https://apify.com/novard.ai/sec-form-d-fresh-capital-radar)** · [Apify Store](https://apify.com/novard.ai) | A daily list of companies that just raised private funding, from SEC filings, built for sales and business development teams |
 
