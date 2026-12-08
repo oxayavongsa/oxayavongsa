@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="40" viewBox="0 0 140 40">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient></defs>
+<rect width="140" height="40" rx="20" fill="#FF0000"/><rect width="140" height="40" rx="20" fill="url(#g)"/>
+<g transform="translate(14 10)"><rect y="3" width="22" height="15" rx="4" fill="#fff"/><path d="M9 6.5l6 4-6 4z" fill="#FF0000"/></g>
+<text x="44" y="25.5" fill="#fff" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing=".5">YOUTUBE</text></svg>
