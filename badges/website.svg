@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="40" viewBox="0 0 150 40">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient></defs>
+<rect width="150" height="40" rx="20" fill="#111827"/><rect width="150" height="40" rx="20" fill="url(#g)"/>
+<g transform="translate(14 10)"><circle cx="10" cy="10" r="9" fill="none" stroke="#14B8A6" stroke-width="2"/><ellipse cx="10" cy="10" rx="4" ry="9" fill="none" stroke="#14B8A6" stroke-width="1.6"/><path d="M1 10h18" stroke="#14B8A6" stroke-width="1.6"/></g>
+<text x="44" y="25.5" fill="#fff" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing=".5">NOVARD.AI</text></svg>
