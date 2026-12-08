@@ -8,7 +8,11 @@ I build applied AI systems that do real operational work: reconciling books, rea
 
 Founder of [Novard.ai](https://www.novard.ai), an AI R&D studio. **Open to forward deployed engineer and applied AI builder roles.**
 
-<b><a href="https://oxayavongsa.github.io/ai-automation-portfolio/">▶ Live Portfolio</a> · <a href="https://www.linkedin.com/in/oxayavongsa">LinkedIn</a> · <a href="https://www.novard.ai">novard.ai</a> · <a href="https://www.youtube.com/@novardai">YouTube</a> · <a href="https://apify.com/novard.ai">Apify Store</a></b>
+<a href="https://oxayavongsa.github.io/ai-automation-portfolio/"><img src="https://raw.githubusercontent.com/oxayavongsa/oxayavongsa/main/badges/portfolio.svg" alt="Portfolio" height="40" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/oxayavongsa"><img src="https://raw.githubusercontent.com/oxayavongsa/oxayavongsa/main/badges/linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;
+<a href="https://www.novard.ai"><img src="https://raw.githubusercontent.com/oxayavongsa/oxayavongsa/main/badges/website.svg" alt="novard.ai" height="40" /></a>&nbsp;
+<a href="https://www.youtube.com/@novardai"><img src="https://raw.githubusercontent.com/oxayavongsa/oxayavongsa/main/badges/youtube.svg" alt="YouTube" height="40" /></a>&nbsp;
+<a href="https://apify.com/novard.ai"><img src="https://raw.githubusercontent.com/oxayavongsa/oxayavongsa/main/badges/apify.svg" alt="Apify Store" height="40" /></a>
 
 </div>
 
