@@ -10,9 +10,9 @@ Founder of [Novard.ai](https://www.novard.ai), an AI R&D studio. **Open to forwa
 
 <a href="https://oxayavongsa.github.io/ai-automation-portfolio/"><img src="https://img.shields.io/badge/▶_Live_Portfolio-14B8A6?style=for-the-badge" /></a>
 <a href="https://www.linkedin.com/in/oxayavongsa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.novard.ai"><img src="https://img.shields.io/badge/novard.ai-111827?style=for-the-badge" /></a>
+<a href="https://www.novard.ai"><img src="https://img.shields.io/badge/Website-novard.ai-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.youtube.com/@novardai"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-<a href="https://apify.com/novard.ai"><img src="https://img.shields.io/badge/Apify_Store-97D700?style=for-the-badge&logo=apify&logoColor=black" /></a>
+<a href="https://apify.com/novard.ai"><img src="https://img.shields.io/badge/Apify-Store-97D700?style=for-the-badge" /></a>
 
 </div>
 
