@@ -8,11 +8,11 @@ I build applied AI systems that do real operational work: reconciling books, rea
 
 Founder of [Novard.ai](https://www.novard.ai), an AI R&D studio. **Open to forward deployed engineer and applied AI builder roles.**
 
-<a href="https://oxayavongsa.github.io/ai-automation-portfolio/"><img src="https://img.shields.io/badge/▶_Live_Portfolio-14B8A6?style=for-the-badge" /></a>
+<a href="https://oxayavongsa.github.io/ai-automation-portfolio/"><img src="https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/oxayavongsa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.novard.ai"><img src="https://img.shields.io/badge/Website-novard.ai-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.novard.ai"><img src="https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.youtube.com/@novardai"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-<a href="https://apify.com/novard.ai"><img src="https://img.shields.io/badge/Apify-Store-97D700?style=for-the-badge" /></a>
+<a href="https://apify.com/novard.ai"><img src="https://img.shields.io/badge/Apify-97D700?style=for-the-badge&logo=apify&logoColor=black" /></a>
 
 </div>
 
