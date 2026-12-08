@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient></defs>
+<rect width="160" height="40" rx="20" fill="#97D700"/><rect width="160" height="40" rx="20" fill="url(#g)"/>
+<g transform="translate(14 10)"><rect width="20" height="20" rx="5" fill="#111"/><path d="M5 15l5-10 5 10" fill="none" stroke="#97D700" stroke-width="2.4" stroke-linejoin="round"/></g>
+<text x="44" y="25.5" fill="#111" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing=".5">APIFY STORE</text></svg>
