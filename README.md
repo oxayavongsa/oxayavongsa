@@ -36,6 +36,7 @@ My applied AI R&D studio. **Site:** [novard.ai](https://www.novard.ai)
 | **WipeMyBills** · [wipemybills.com](https://wipemybills.com) · [code](https://github.com/oxayavongsa/wipe-my-bills-app) | Verified working people list bills; donors pay the biller directly. One Expo codebase for iOS, Android, and web, with a Supabase backend, AI request reviewer, Stripe payments, and a 50-state rules engine |
 | **Lazy Accounting** · [lazyaccounting.com](https://lazyaccounting.com) · [open-source core](https://github.com/oxayavongsa/lazy-accounting-core) | Free, open-source bookkeeping for freelancers and small businesses: Plaid bank sync, AI categorizing, receipts, GPS mileage, invoices, payroll, 1099s, live Schedule C and quarterly tax estimates, and 12 industry-ready charts of accounts |
 | **THRESHOLD: Night Shift** · [play in the browser](https://threshold-night-shift.pages.dev) | Mixed-reality horror game for Meta Quest 3, with an automated freeze-gate test so no release ships with a stall |
+| **eSignPen** | Electronic signature tool (in development) |
 
 ### 🤖 AI agents & automation
 
